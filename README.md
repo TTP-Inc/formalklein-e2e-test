@@ -6,9 +6,10 @@ Playwright を使った E2E テストの準備用リポジトリです。
 
 ```bash
 npm install
-npx playwright install chromium
 cp .env.example .env
 ```
+
+Microsoft Edge がローカル環境にインストール済みであることを前提にしています。
 
 ## 実行
 
